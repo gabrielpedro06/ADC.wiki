@@ -51,7 +51,9 @@ Configuração do Sistema: Ajustar configurações globais e permissões de util
 ## 🛠️ Tecnologias Utilizadas
 Linguagem de Programação: Python 3​
 
-Bibliotecas/Módulos: json, ....,​
+**Bibliotecas/Módulos:** json, getpass
+* Utilização do json: Manipulação de ficheiros
+* Utilização do getpass: Para colocar inputs sem que eles sejam vistos. (Simular a introdução de uma palavra-passe)​
 
 Armazenamento dos Dados: Ficheiros locais (JSON).​
 
@@ -64,6 +66,6 @@ Armazenamento dos Dados: Ficheiros locais (JSON).​
 > `python app.py`
 
 ## 📌 Notas Adicionais
-A conta de administrador é previamente criada no código. Consulte o ficheiro funcionarios.json para obter as credenciais padrão.​
+As contas dos utilizadores são previamente criadas no código. Consulte o ficheiro _funcionarios.json_ para obter as credenciais padrão.​
 
 Certifique-se que os ficheiros na pasta data/ estão corretamente formatados e acessíveis.​
